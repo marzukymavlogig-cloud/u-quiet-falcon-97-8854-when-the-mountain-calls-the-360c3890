@@ -85,3 +85,10 @@ wolves, rope bridge), 2-title.jpg (ASCII mountain, seed, quest preview),
 (S rating, run stats). Viewed and iterated: map brightened, title overflow
 fixed, minimap labels shortened, chasm glyph made readable, cover staging
 enemies made visible.
+
+## Repo
+
+- https://github.com/marzukymavlogig-cloud/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890
+  (public, MIT, About homepage = bounty URL, topic makefun)
+- Game commit: 3cc392b (plus this log commit). Not bundled, not submitted —
+  coordinator's job.
