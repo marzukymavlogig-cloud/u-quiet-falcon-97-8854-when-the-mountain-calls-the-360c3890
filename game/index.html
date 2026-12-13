@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Ctext y=%2713%27 font-size=%2713%27 fill=%27%23ffd75e%27%3E@%3C/text%3E%3C/svg%3E">
+<title>When the Mountain Calls — an ASCII roguelike</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #070c14;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "DejaVu Sans Mono", ui-monospace, monospace;
+  }
+  #stage {
+    width: min(1280px, 100vw);
+    aspect-ratio: 1280 / 480;
+    box-shadow: 0 18px 60px rgba(0,0,0,.65), 0 0 0 1px #22304a;
+    border-radius: 6px;
+    outline: none;
+  }
+  #fallback {
+    color: #aebfd8; max-width: 720px; padding: 24px; line-height: 1.6;
+    display: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1280" height="480" tabindex="0"
+  aria-label="When the Mountain Calls: an ASCII roguelike. Use arrow keys or WASD to move."></canvas>
+<div id="fallback">
+  <h1>When the Mountain Calls</h1>
+  <p>An ASCII roguelike of nine regions, one quest, and the gear you carry.
+  This game needs JavaScript and a keyboard: arrows or WASD move, Shift
+  shoves, t throws a stone, f waves the firebrand, b rings the bell.</p>
+</div>
+<script>
+  if (!window.CanvasRenderingContext2D) {
+    document.getElementById('stage').style.display = 'none';
+    document.getElementById('fallback').style.display = 'block';
+  }
+</script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
